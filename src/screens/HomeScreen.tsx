@@ -25,6 +25,10 @@ const HomeScreen: React.FC = () => {
   ];
 
   const handleMenuPress = (title: string) => {
+    if (title === 'Search') {
+      (navigation as any).navigate('Search');
+      return;
+    }
     // Handle menu item press, for now just alert
     alert(`Pressed ${title}`);
   };
